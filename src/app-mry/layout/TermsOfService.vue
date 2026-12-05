@@ -366,7 +366,10 @@
                                 ordinances, rules, regulations and guidelines;
                             </p>
                             <p>
-                                6.5 it has taken or will take all necessary steps to ensure that nothing is or will be
+                                6.5 Message Preferences: Customer is solely responsible for obtaining and maintaining any required consent from end users for Messages sent via the Services, and for honouring opt-in / opt-out preferences (including per message category such as marketing). Where Customer uses Mehery’s message preference controls or APIs, Customer shall configure and use them in accordance with Applicable Laws (including DPDP, where applicable) and Channel provider rules.
+                            </p>
+                            <p>
+                                6.6 it has taken or will take all necessary steps to ensure that nothing is or will be
                                 contained in the Content/Information which might make its transmission illegal or
                                 actionable for any reason as per any applicable laws.
                             </p>
@@ -706,6 +709,9 @@
                                 12.6 Mehery shall take appropriate measures against unauthorized access, loss,
                                 destruction, or misuse of data and shall immediately notify the Customer upon becoming
                                 aware of any breach.
+                            </p>
+                            <p>
+                                12.7 Mehery may provide features that allow Customer to record and enforce end-user message preferences (including category-level opt-in / opt-out) for Campaign and API-originated Messages. Enforcement scope, limitations (for example agent/bot/system replies), and configuration are as described in Mehery’s product documentation. Customer remains the controller / Data Fiduciary for such preferences and related Personal Data.
                             </p>
                         </div>
                     </div>
