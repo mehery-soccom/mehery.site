@@ -289,7 +289,8 @@ const useDataPoints = ref([
   'Allow participation in interactive features',
   'Provide customer support',
   'Analyze usage and improve services',
-  'Monitor for security, technical, or fraud-related issues'
+  'Monitor for security, technical, or fraud-related issues',
+  'communicate with you through  Whatsapp, Email, SMS and RCS for service updates and important notifications'
 ]);
 
 const disclosurePoints = ref([
